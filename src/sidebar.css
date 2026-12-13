@@ -1,0 +1,14 @@
+/* Side-bar navigation for the dashboards (wide screens). On phones the tabs stay as a scrolling top bar. */
+.sb-brand{display:none}
+@media (min-width:900px){
+  body{padding-left:calc(244px + 24px)!important}
+  .sb-brand{display:flex;align-items:center;gap:10px;position:fixed;left:0;top:0;width:244px;height:60px;z-index:41;padding:0 16px;background:var(--surface,#fff);border-right:1px solid var(--line,#ddd);border-bottom:1px solid var(--line,#ddd);font:700 15px var(--f-head,system-ui);color:var(--ink,#111);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .sb-brand i{width:28px;height:28px;border-radius:8px;background:var(--accent,#1D4E89);color:var(--accent-ink,#fff);display:grid;place-items:center;font-style:normal;flex:none}
+  nav.tabs{position:fixed!important;left:0!important;top:60px!important;bottom:0;width:244px;z-index:40;flex-direction:column;gap:2px;overflow-y:auto;overflow-x:hidden;margin:0!important;padding:10px 8px 64px!important;background:var(--surface,#fff)!important;border-bottom:0!important;border-right:1px solid var(--line,#ddd)}
+  nav.tabs button{text-align:left;white-space:normal;border:0!important;border-left:3px solid transparent!important;border-radius:6px;padding:9px 12px}
+  nav.tabs button:hover{background:var(--surface2,#eef)}
+  nav.tabs button[aria-current=page]{background:var(--accent-soft,#dde8f7);border-left-color:var(--accent,#1D4E89)!important}
+  .host-bar{left:10px;bottom:10px;width:224px;justify-content:space-between}
+  .host-bar a,.host-bar button{flex:1;text-align:center}
+}
+@media print{.sb-brand,nav.tabs,.host-bar{display:none!important}body{padding-left:0!important}}

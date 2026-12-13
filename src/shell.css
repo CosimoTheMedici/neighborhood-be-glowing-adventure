@@ -1,0 +1,26 @@
+.shell{--ink:#14213d;--muted:#5b6679;--line:#d9dfea;--brand:#1f5fbf;--bg:#f2f4f8;--card:#fff;
+  min-height:100vh;background:var(--bg);color:var(--ink);font:15px/1.5 'Public Sans',system-ui,sans-serif;padding:0 16px 40px}
+.shell *{box-sizing:border-box}
+.shell .wrap{max-width:880px;margin:0 auto}
+.shell header.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;flex-wrap:wrap}
+.shell h1{font:700 24px 'Bricolage Grotesque',system-ui,sans-serif;margin:0}
+.shell h2{font:700 18px 'Bricolage Grotesque',system-ui,sans-serif;margin:0 0 10px}
+.shell .muted{color:var(--muted);font-size:13px}
+.shell .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+.shell .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.shell label{display:block;font-weight:600;font-size:13px;margin:0 0 12px}
+.shell input,.shell select{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff;min-height:44px}
+.shell button,.shell a.btn{display:inline-block;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:600 14px inherit;cursor:pointer;text-decoration:none;min-height:44px}
+.shell button.ghost,.shell a.ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.shell button.sm{padding:6px 10px;min-height:36px;font-size:13px}
+.shell button:disabled{opacity:.5;cursor:default}
+.shell .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.shell .alert{background:#fff4e5;border:1px solid #f1c27d;border-radius:10px;padding:10px 12px;margin-bottom:12px;font-size:14px}
+.shell .alert.ok{background:#e8f6ee;border-color:#9fd5b5}
+.shell table{width:100%;border-collapse:collapse;font-size:14px}
+.shell th,.shell td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+.shell .chip{display:inline-block;padding:2px 8px;border-radius:99px;background:#eef2fb;font-size:12px;font-weight:600}
+.shell .login{max-width:420px;margin:8vh auto 0}
+.host-bar{position:fixed;left:10px;bottom:10px;z-index:99999;display:flex;gap:6px;font:600 12px system-ui,sans-serif}
+.host-bar a,.host-bar button{background:#14213dcc;color:#fff;border:0;border-radius:99px;padding:8px 14px;text-decoration:none;cursor:pointer;font:inherit;backdrop-filter:blur(4px)}
+@media print{.host-bar{display:none}}
